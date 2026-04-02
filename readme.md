@@ -73,6 +73,4 @@ Este projeto é focado em aprendizado e prática de lógica de programação, ut
 ---
 
 Feito para estudos e prática 🚀
-"# corrida-de-carrinho-NodeJs-"  
-"# corrida-de-carrinho-NodeJs-" 
-"# corrida-de-carrinho-NodeJs-" 
+
