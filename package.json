@@ -1,0 +1,13 @@
+{
+  "name": "desafiodiomariokart",
+  "version": "1.0.0",
+  "description": "Este projeto simula uma corrida de carrinhos inspirada no universo do Mario, onde os personagens competem em uma pista com eventos aleatórios e uso de atributos especiais.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
